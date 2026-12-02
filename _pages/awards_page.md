@@ -8,7 +8,7 @@ permalink: /awards/
 
 | Entry            | Month Year   | Committee                                                    | Amount
 | --------         | :------: | ------------------------------------------------------------ | :---------------:
-|NeurIPS Affinity Mentorship complimentary registration |Nov. 2026 " NeurIPS Affinity Chairs |~800 E|
+|NeurIPS Affinity Mentorship complimentary registration |Nov. 2026 | NeurIPS Affinity Chairs |~800 &euro; (registration fee)|
 |[Outstanding Reviewer award for Mechanistic Interpretability Workshop at ICML 2026](https://drive.google.com/file/d/1B1YTKKlBbcfVYGJbPWO6LR2S1i0aWs54/view?usp=share_link)|Jul. 2026 | ICML Mech. Interpretability Workshop Chairs | - |
 |[Accomodation/financial award from ICML 2026](https://drive.google.com/file/d/1Te6JywRBL_KdsrMqpRufGv7U1tAp4PM3/view?usp=sharing) | Jun. 2026 | ICML Area chairs | ~1900$ + 800 $ (registration fee) |
 |[Golden reviewer - Top reviewer award from ICML 2026](https://dimitra-maoutsa.github.io/M-Dims-Blog/posts/ICML26_gold_reviewer.html) | May 2026 | ICML Area chairs | ~800 $ (registration fee) |
