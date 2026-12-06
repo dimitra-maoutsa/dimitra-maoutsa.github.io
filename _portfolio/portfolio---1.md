@@ -17,7 +17,7 @@ See here the project page (_still under construction but somewhat more informati
 
 
 
-Extensions of this work on more complicated settings and work will appear online in the future.
+Extensions of this work on more complicated settings will appear online in the future.
 
 
 ## Nonlinear dynamics
