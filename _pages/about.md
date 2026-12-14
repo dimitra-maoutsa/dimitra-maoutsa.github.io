@@ -19,6 +19,8 @@ Ongoing projects (as of Nov. 2026) involve:
 
 For further ongoing directions, please feel free to reach out.
 
+_Please prefer to not use my **tum.de** e-mail to contact me. I have lifetime forwarding since the tum accounts seem to remain alive forever for forwarding only incoming emails, but cannot answer through this, and do not want my e-mails to go through the TUM server._
+
 
 :closed_book: <ins>From the current projects I have **a single author publication** [[Maoutsa, NeurIPS; 2026](https://dimitra-maoutsa.github.io/M-Dims-Blog/posts/Neurips_accepted_paper.html)], **a last author micro-publication** [[Madrid-Carvajal, J., et al.; 2026](https://zenodo.org/records/21364412)], and I am currently preparing
 **another first author publication**</ins> with a very preliminary pre-print here: [[Maoutsa, NeurReps workshop - NeurIPS; 2025](https://arxiv.org/abs/2512.09366)].
@@ -94,7 +96,7 @@ I also (co-)supervised **three Master’s students** working on:
   </tr>
 </table>
 
-Please prefer to not use my **tum.de** e-mail to contact me. I have lifetime forwarding since the account seems to remain alive forever, but cannot answer through this, and do not want my e-mails to go through the TUM server.
+
 
 [^1]: Provided here to fend off creative fiction, in case some well-meaning person happens to claim that I don’t have a PhD...😘 In fact, you can even browse the [thesis reviews](https://dimitra-maoutsa.github.io/files/Gutachten_Maoutsa.pdf), or read the actual published(!) document [online](https://depositonce.tu-berlin.de/items/19509be7-75b6-4774-a66c-bcc4c75fed8f) and [here](https://web.archive.org/web/20251023174914/https://depositonce.tu-berlin.de/items/19509be7-75b6-4774-a66c-bcc4c75fed8f). And since someone has been seeding doubts about whether I actually have all my degrees, here is my [diploma thesis](https://dspace.lib.ntua.gr/xmlui/handle/123456789/8730?locale-attribute=en) ( Here is the wayback archived version [here](https://web.archive.org/web/20251011171602/https://dspace.lib.ntua.gr/xmlui/handle/123456789/8730?locale-attribute=en) ).  Unfortunatelly my M.Sc. thesis seems to have been embargoed forever (was supposed to be embargoed for a year until we publish our paper), but I was about to start a [PhD with the same advisors in the same university](https://drive.google.com/file/d/1l5_VFxd24YDj9azy8-SYhWurGlEVQZ2S/view?pli=1) before my main advisor moved universities, so I think that this strongly suggests that I might have that one too.
 [^2]: And no corrections.
