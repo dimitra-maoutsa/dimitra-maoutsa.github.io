@@ -19,7 +19,7 @@ Ongoing projects (as of Nov. 2026) involve:
 
 For further ongoing directions, please feel free to reach out.
 
-_Please prefer to not use my **tum.de** e-mail to contact me. I have lifetime forwarding since the tum accounts seem to remain alive forever for forwarding only incoming emails, but cannot answer through this, and do not want my e-mails to go through the TUM server._
+_Please prefer to not use my **tum.de** e-mail to contact me. I have lifelong forwarding since the tum accounts seem to remain alive forever [for forwarding only incoming emails](https://www.it.tum.de/en/it/faq/e-mail/e-mail-in-general/what-is-lifelong-forwarding/), but cannot answer through this, and do not want my e-mails to go through the TUM server._
 
 
 :closed_book: <ins>From the current projects I have **a single author publication** [[Maoutsa, NeurIPS; 2026](https://dimitra-maoutsa.github.io/M-Dims-Blog/posts/Neurips_accepted_paper.html)], **a last author micro-publication** [[Madrid-Carvajal, J., et al.; 2026](https://zenodo.org/records/21364412)], and I am currently preparing
